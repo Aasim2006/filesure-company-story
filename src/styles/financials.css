@@ -1,0 +1,254 @@
+.financial-section {
+  min-width: 0;
+}
+
+.financial-header,
+.chart-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.financial-header {
+  margin-bottom: 26px;
+}
+
+.financial-header h2 {
+  margin: 0;
+}
+
+.view-switch,
+.metric-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  background: #f2f5f7;
+  border-radius: 9px;
+}
+
+.view-switch button,
+.metric-switch button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 180ms ease;
+}
+
+.view-switch button:hover,
+.metric-switch button:hover {
+  color: var(--primary);
+}
+
+.view-switch button.selected,
+.metric-switch button.selected {
+  background: white;
+  color: var(--primary-dark);
+  border-color: #d1e3df;
+  box-shadow: 0 1px 3px #1018280d;
+  font-weight: 600;
+}
+
+.chart-unit {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.financial-chart {
+  width: 100%;
+  height: 340px;
+  margin-top: 18px;
+  min-width: 0;
+}
+
+.financial-tooltip {
+  background: white;
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 24px #10182814;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 220px;
+}
+
+.financial-tooltip strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--heading);
+}
+
+.financial-tooltip small {
+  color: var(--muted);
+}
+
+.tooltip-warning {
+  color: var(--warning);
+}
+
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.chart-legend span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.teal {
+  background: #08776d;
+}
+
+.red {
+  background: #c44035;
+}
+
+.amber {
+  background: #d99016;
+}
+
+.chart-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.chart-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 12px;
+  color: var(--warning);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.chart-warning svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.chart-warning:hover {
+  text-decoration: underline;
+}
+
+.desktop-financial-table {
+  overflow-x: auto;
+}
+
+.flagged-row {
+  background: #fffaeb;
+}
+
+.missing-cell {
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.mobile-financial-list {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .financial-header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+
+  .financial-chart {
+    height: 270px;
+    margin-top: 12px;
+  }
+
+  .chart-controls {
+    gap: 12px;
+  }
+
+  .chart-unit {
+    font-size: 12px;
+  }
+
+  .metric-switch button,
+  .view-switch button {
+    min-height: 40px;
+    padding: 7px 13px;
+  }
+
+  .chart-legend {
+    gap: 16px;
+    font-size: 12px;
+  }
+
+  .desktop-financial-table {
+    display: none;
+  }
+
+  .mobile-financial-list {
+    display: block;
+  }
+
+  .mobile-financial-record {
+    padding: 20px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .record-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--heading);
+    overflow-wrap: anywhere;
+  }
+
+  .record-heading small {
+    color: var(--muted);
+  }
+
+  .record-values {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+    margin: 16px 0 0;
+  }
+
+  .record-values dt {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .record-values dd {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+}

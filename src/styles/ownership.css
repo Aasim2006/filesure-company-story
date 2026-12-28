@@ -1,0 +1,390 @@
+.ownership-section {
+  scroll-margin-top: 100px;
+}
+
+.ownership-heading {
+  margin-bottom: 36px;
+}
+
+.ownership-heading h2 {
+  margin-bottom: 10px;
+}
+
+.ownership-heading > p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ownership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.ownership-column {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ownership-column:first-child {
+  padding-right: 48px;
+}
+
+.ownership-column:last-child {
+  padding-left: 48px;
+  border-left: 1px solid #e5e7eb;
+}
+
+.ownership-column-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.ownership-column-heading svg {
+  color: #0f766e;
+  flex-shrink: 0;
+}
+
+.ownership-column-heading h3 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.5;
+}
+
+.director-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.director-row {
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.director-row:first-child {
+  padding-top: 0;
+}
+
+.director-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.director-top h4 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.5;
+}
+
+.director-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.director-status.on-record {
+  color: #0f766e;
+  background: #ecfdf5;
+}
+
+.director-status.former {
+  color: #4b5563;
+  background: #f3f4f6;
+}
+
+.director-description {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.ownership-source {
+  display: block;
+  margin-top: 7px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #6b7280;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.ownership-disclaimer {
+  margin: 18px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+.shareholder-highlight {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.shareholder-number {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  color: #111827;
+  font-variant-numeric: tabular-nums;
+}
+
+.shareholder-highlight p {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.shareholder-highlight small {
+  display: block;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.shareholder-table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 14px;
+}
+
+.shareholder-table th,
+.shareholder-table td {
+  padding: 13px 12px;
+  vertical-align: middle;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.shareholder-table th {
+  background: #f9fafb;
+  font-weight: 500;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.shareholder-table td {
+  color: #374151;
+  line-height: 1.5;
+}
+
+.shareholder-table th:last-child,
+.shareholder-table td:last-child {
+  text-align: right;
+}
+
+.shareholder-table td:last-child {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.shareholder-table .ownership-source {
+  margin-top: 3px;
+  font-size: 11px;
+}
+
+.ownership-information {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #dcebe8;
+  background: #f5faf9;
+}
+
+.ownership-information > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #0f766e;
+}
+
+.ownership-information h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-family: inherit;
+  font-weight: 600;
+  color: #134e4a;
+  line-height: 1.5;
+}
+
+.ownership-information p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+.ownership-information strong {
+  font-weight: 600;
+}
+
+.ownership-information a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ownership-information a:hover {
+  text-decoration: underline;
+}
+
+.ownership-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 18px;
+  color: #92400e;
+}
+
+.ownership-warning svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.ownership-warning p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #92400e;
+}
+
+.ownership-empty {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .ownership-column:first-child {
+    padding-right: 28px;
+  }
+
+  .ownership-column:last-child {
+    padding-left: 28px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .ownership-section {
+    scroll-margin-top: 80px;
+  }
+
+  .ownership-heading {
+    margin-bottom: 28px;
+  }
+
+  .ownership-heading h2 {
+    margin-bottom: 8px;
+  }
+
+  .ownership-heading > p {
+    font-size: 14px;
+  }
+
+  .ownership-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .ownership-column:first-child {
+    padding-right: 0;
+  }
+
+  .ownership-column:last-child {
+    padding-left: 0;
+    padding-top: 28px;
+    border-left: none;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .ownership-column-heading {
+    margin-bottom: 22px;
+  }
+
+  .ownership-column-heading h3 {
+    font-size: 16px;
+  }
+
+  .director-row {
+    padding: 18px 0;
+  }
+
+  .director-top h4 {
+    font-size: 15px;
+  }
+
+  .director-description {
+    font-size: 14px;
+  }
+
+  .director-status {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .shareholder-number {
+    font-size: 42px;
+  }
+
+  .shareholder-highlight {
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+
+  .shareholder-table th,
+  .shareholder-table td {
+    padding: 13px 10px;
+  }
+
+  .shareholder-table th {
+    font-size: 13px;
+  }
+
+  .ownership-information {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .ownership-disclaimer {
+    font-size: 13px;
+  }
+}
