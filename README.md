@@ -1,5 +1,9 @@
 # A Company's Story
 
+## Live Demo
+
+[View the live application](https://filesure-company-story-one.vercel.app/)
+
 A responsive web application that turns raw company filings into a readable business story.
 
 Built for the FileSure take-home project using the supplied fictional company dataset, Tarangini Packaging Private Limited.
